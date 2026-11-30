@@ -1,3 +1,7 @@
+### Currently this is the _DEFAULT_ README. I'll later edit it.  This project is intended to be a refactor/v2/open-source of the current online project "pixelatedSeal".  
+  
+#### Check it out at: https://pixelated.foreignseal.com  
+  
 # Welcome to React Router!
 
 A modern, production-ready template for building full-stack React applications using React Router.
