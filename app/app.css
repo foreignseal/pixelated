@@ -1,15 +1,54 @@
 @import "tailwindcss";
 
-@theme {
+@theme inline {
+  /* Placeholder */
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --font-heading: "Inter";
+
+  --color-bg: --theme-bg;
+  --color-base: --theme-base;
 }
 
-html,
-body {
-  @apply bg-white dark:bg-gray-950;
+/* Dark theme */
+:root, [theme="dark"] {
+  color-scheme: dark;
+  --theme-bg: #121314;
+  --theme-base: #EDF4F7;
+}
 
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
+/* Light theme */
+:root, [theme="light"] {
+  color-scheme: light;
+  --theme-bg: #F4F6F8;
+  --theme-base: #181A1B;
+}
+
+/* Spooky theme */
+:root, [theme="spooky"] {
+  color-scheme: dark;
+  --theme-bg: #11091c;
+  --theme-base: #fdf0d5;
+}
+
+/* Green theme */
+:root, [theme="green"] {
+  color-scheme: dark;
+  --theme-bg: #061a0e;
+  --theme-base: #dcffe4;
+}
+
+/* Christmas theme */
+:root, [theme="christmas"] {
+  color-scheme: light;
+  --theme-bg: #fec7c7;
+  --theme-base: #191b18;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-base);
   }
 }
